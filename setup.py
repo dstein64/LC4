@@ -18,7 +18,6 @@ setup(
         'Topic :: Scientific/Engineering',
         'Topic :: Security',
         'Topic :: Security :: Cryptography',
-        'License :: OSI Approved :: MIT License',
         'Operating System :: Unix',
         'Operating System :: POSIX :: Linux',
         'Operating System :: MacOS',
